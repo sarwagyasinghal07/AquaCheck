@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>About Project</title>
+    <link rel="icon" href="{{ url_for('static', filename='logo.png') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+        <h2><a href="{{ url_for('home') }}" class="logo">AquaCheck</a></h2>
+        <ul>
+            <li><a href="{{ url_for('home') }}">Home</a></li>
+            <li><a href="{{ url_for('checker') }}">Check Water</a></li>
+            <li><a href="{{ url_for('info') }}">Learn</a></li>
+            <li><a href="{{ url_for('about') }}">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN SECTION -->
+
+
+    <section class="about-page">
+
+        <h1>About This Project</h1>
+        <p class="subtitle">Water Quality Awareness Tool</p>
+
+        <div class="slider-wrapper">
+            <button class="slider-btn left">&#8592;</button>
+            <div class="slider-track">
+                <div class="about-card carousel-card">
+                    <h2>Objective</h2>
+                    <p>
+                        The objective of this project is to educate users about water quality
+                        by analyzing key parameters and determining whether the water is safe
+                        for consumption.
+                    </p>
+                </div>
+
+                <div class="about-card carousel-card">
+                    <h2>Methodology</h2>
+                    <ul>
+                        <li>User inputs water parameters (pH, TDS, Turbidity, Hardness)</li>
+                        <li>The system compares values with standard limits</li>
+                        <li>Water is classified as Safe or Unsafe</li>
+                        <li>Results are displayed with explanations</li>
+                    </ul>
+                </div>
+
+                <div class="about-card carousel-card">
+                    <h2>Tools & Technologies</h2>
+                    <ul>
+                        <li>HTML – Structure of website</li>
+                        <li>CSS – Styling and UI design</li>
+                        <li>JavaScript – Logic and interaction</li>
+                        <li>Python – Backend processing</li>
+                    </ul>
+                </div>
+
+                <div class="about-card carousel-card">
+                    <h2>Key Features</h2>
+                    <ul>
+                        <li>Interactive water quality checker</li>
+                        <li>Real-time Safe/Unsafe classification</li>
+                        <li>Educational information section</li>
+                        <li>Modern UI design</li>
+                    </ul>
+                </div>
+
+                <div class="about-card carousel-card full-width">
+                    <h2>Conclusion</h2>
+                    <p>
+                        This project helps users understand water quality in a simple and
+                        effective way, promoting awareness about safe drinking water and
+                        its importance for health.
+                    </p>
+                </div>
+            </div>
+            <button class="slider-btn right">&#8594;</button>
+        </div>
+
+
+    </section>
+
+    <script src="{{ url_for('static', filename='serenity.js') }}"></script>
+</body>
+
+</html>

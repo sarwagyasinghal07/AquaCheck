@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Learn Water Quality</title>
+    <link rel="icon" href="{{ url_for('static', filename='logo.png') }} ">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+        <h2><a href="{{ url_for('home') }}" class="logo">AquaCheck</a></h2>
+        <ul>
+            <li><a href="{{ url_for('home') }}">Home</a></li>
+            <li><a href="{{ url_for('checker') }}">Check Water</a></li>
+            <li><a href="{{ url_for('info') }}">Learn</a></li>
+            <li><a href="{{ url_for('about') }}">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN SECTION -->
+
+
+    <section class="info-page">
+
+        <h1>Water Quality Basics</h1>
+        <p class="subtitle">Quick understanding with trusted references</p>
+
+        <div class="slider-wrapper">
+            <button class="slider-btn left">&#8592;</button>
+            <div class="slider-track" id="info-slider">
+                <!-- pH -->
+                <div class="info-card carousel-card">
+                    <h2>💧 pH Level</h2>
+                    <p><strong>Safe:</strong> 6.5 – 8.5</p>
+                    <p>Indicates acidity or alkalinity of water.</p>
+                    <a href="https://www.who.int/news-room/fact-sheets/detail/drinking-water" target="_blank">Learn more
+                        →</a>
+                </div>
+
+                <!-- TDS -->
+                <div class="info-card carousel-card">
+                    <h2>TDS</h2>
+                    <p><strong>Ideal:</strong> Below 500 ppm</p>
+                    <p>Represents dissolved salts and minerals.</p>
+                    <a href="https://www.epa.gov/water-research" target="_blank">Learn more →</a>
+                </div>
+
+                <!-- Turbidity -->
+                <div class="info-card carousel-card">
+                    <h2>Turbidity</h2>
+                    <p><strong>Safe:</strong> Below 5 NTU</p>
+                    <p>Measures clarity of water.</p>
+                    <a href="https://www.cdc.gov/healthywater/" target="_blank">Learn more →</a>
+                </div>
+
+                <!-- Hardness -->
+                <div class="info-card carousel-card">
+                    <h2>Hardness</h2>
+                    <p><strong>Good:</strong> Below 200 mg/L</p>
+                    <p>Caused by calcium & magnesium.</p>
+                    <a href="https://www.bis.gov.in/" target="_blank">Learn more →</a>
+                </div>
+            </div>
+            <button class="slider-btn right">&#8594;</button>
+        </div>
+
+    </section>
+
+    <script src="{{ url_for('static', filename='serenity.js') }}"></script>
+
+</html>
+
+</body>

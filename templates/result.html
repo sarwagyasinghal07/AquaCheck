@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Result</title>
+    <link rel="icon" href="{{ url_for('static', filename='logo.png') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2><a href="{{ url_for('home') }}" class="logo">AquaCheck</a></h2>
+    </nav>
+
+    <section class="checker-section">
+
+        <div class="result-card {% if result == 'SAFE' %}safe{% else %}unsafe{% endif %}">
+            <h2>{{ result }}</h2>
+
+            {% for msg in message %}
+            <p>{{ msg }}</p>
+            {% endfor %}
+
+        </div>
+
+    </section>
+
+    <script src="{{ url_for('static', filename='serenity.js') }}"></script>
+</body>
+
+</html>
